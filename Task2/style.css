@@ -1,0 +1,316 @@
+/* Basic Reset & Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Sidebar Enhancements --- */
+
+#welcomeHeading {
+    /* Use a slightly different color for personality */
+    color: #0d9488; /* Teal color */
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+#greetingMessage {
+    font-size: 0.95em;
+    color: #6c757d;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.status-list {
+    list-style: none;
+    padding: 0;
+}
+
+.status-list li {
+    padding: 5px 0;
+    font-size: 0.9em;
+    color: #495057;
+    font-weight: 500;
+}
+
+/* Style the checkmark icon if available */
+.status-list li i {
+    color: #10b981; /* Green checkmark */
+    margin-right: 8px;
+}
+
+body {
+    /* Use a modern, readable font */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f5; /* Very light, cool background */
+    color: #343a40; /* Darker, professional text color */
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #1e3a8a; /* Deep, professional blue for headings */
+    margin-bottom: 0.8em;
+    font-weight: 600;
+}
+
+/* --- Navigation Bar (Professional Flexbox) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff; /* White navigation bar */
+    border-bottom: 1px solid #dee2e6; /* Subtle separator line */
+    padding: 18px 40px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Soft, subtle shadow */
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+.nav-links a {
+    color: #495057; /* Muted link color */
+    text-decoration: none;
+    margin-left: 25px;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+/* Underline effect on hover */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: #1e3a8a;
+    transition: width 0.3s cubic-bezier(0.8, 0, 0.2, 1);
+}
+
+.nav-links a:hover {
+    color: #1e3a8a;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+    left: 0;
+    background: #1e3a8a;
+}
+
+/* --- CSS Grid Layout (Clean and Defined) --- */
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        "sidebar main-content"
+        "footer footer";
+    grid-template-columns: 250px 1fr; /* Fixed width sidebar for stability */
+    gap: 30px;
+    padding: 30px;
+    max-width: 1300px;
+    margin: 30px auto; /* Centered content area */
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* More noticeable, professional shadow */
+    border-left: 5px solid #1e3a8a; /* Accent color strip */
+}
+
+.main-content {
+    grid-area: main-content;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #f8f9fa; /* Very light grey footer */
+    color: #6c757d;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+/* --- Contact Form Styling (Inputs & Buttons) --- */
+.contact-form {
+    margin-top: 25px;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background-color: #fcfcfc;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #495057;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da; /* Subtle border */
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 0.2rem rgba(30, 58, 138, 0.25); /* Focus ring */
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Primary Action Button Style */
+#submitBtn, #addTaskBtn, .remove-btn {
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#submitBtn, #addTaskBtn {
+    background-color: #10b981; /* Green/Teal Action Color */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+#submitBtn:hover, #addTaskBtn:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+}
+
+/* Form Validation Feedback */
+.error-text {
+    color: #dc3545; /* Standard red for errors */
+    font-size: 0.85em;
+    height: 1.2em;
+    display: block;
+    margin-top: 5px;
+}
+
+.invalid {
+    border-color: #dc3545 !important;
+}
+
+/* --- To-Do List Styling --- */
+.todo-app {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+}
+
+#taskInput {
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    width: calc(75% - 10px);
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+#addTaskBtn {
+    width: 25%;
+    padding: 12px 15px;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 1.05em;
+    color: #495057;
+}
+
+#taskList li:last-child {
+    border-bottom: none;
+}
+
+.remove-btn {
+    background-color: #dc3545; /* Red for destructive action */
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+}
+
+/* --- Media Query for Responsiveness (Mobile View) --- */
+@media (max-width: 992px) {
+    .grid-container {
+        grid-template-areas:
+            "sidebar"
+            "main-content"
+            "footer";
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 15px;
+        margin: 15px auto;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 5px;
+    }
+
+    #taskInput, #addTaskBtn {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+}

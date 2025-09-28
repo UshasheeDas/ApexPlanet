@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5: Final Project - Optimized Catalog</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>ApexStore Product Catalog</h1>
+        <p>A fully optimized and responsive capstone project.</p>
+    </header>
+
+    <main class="container">
+        
+        <aside class="sidebar">
+            <h2>Filter Options</h2>
+            
+            <div class="filter-group">
+                <h3>Category</h3>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="books">Books</option>
+                    <option value="clothing">Clothing</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <h3>Sort By</h3>
+                <select id="sort-by">
+                    <option value="price-asc">Price (Low to High)</option>
+                    <option value="price-desc">Price (High to Low)</option>
+                    <option value="rating-desc">Rating (High to Low)</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <button id="apply-filters-btn">Apply Filters</button>
+            </div>
+        </aside>
+
+        <section id="product-list">
+            <p id="loading-message">Loading products...</p>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2024 ApexPlanet Task 5 Capstone Project
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

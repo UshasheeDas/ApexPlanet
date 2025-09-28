@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate Web Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">My App</div>
+        <nav class="nav-links">
+            <a href="#form-section">Contact</a>
+            <a href="#todo-section">To-Do List</a>
+        </nav>
+    </header>
+
+    <main class="grid-container">
+
+        <aside class="sidebar">
+            <h2 id="welcomeHeading">Hello, Developer!</h2>
+            <p id="greetingMessage">Loading personalized welcome...</p>
+            
+            <hr style="margin: 15px 0; border-color: #e9ecef;">
+            
+            <h3>Project Status</h3>
+            <ul class="status-list">
+                <li><i class="fas fa-check-circle"></i> Form Validation: Complete</li>
+                <li><i class="fas fa-check-circle"></i> Responsive Grid: Complete</li>
+                <li><i class="fas fa-check-circle"></i> To-Do List: Complete</li>
+            </ul>
+        </aside>
+
+        <section class="main-content">
+            
+            <h2 id="form-section">Contact Us</h2>
+            <form id="contactForm" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <small class="error-text" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    <small class="error-text" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <small class="error-text" id="messageError"></small>
+                </div>
+
+                <button type="submit" id="submitBtn">Send Message</button>
+
+            </form>
+
+            <hr>
+
+            <h2 id="todo-section">Dynamic To-Do List</h2>
+            <div class="todo-app">
+                <input type="text" id="taskInput" placeholder="New task...">
+                <button id="addTaskBtn">Add Task</button>
+                <ul id="taskList">
+                    </ul>
+            </div>
+
+        </section>
+        
+        <footer class="footer">
+            &copy; 2025 Intermediate Project
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

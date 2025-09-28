@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio & Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">MyDevPortfolio</div>
+        <nav class="nav-links">
+            <a href="#about"><i class="fas fa-user"></i> About</a>
+            <a href="#quiz-section"><i class="fas fa-question-circle"></i> Quiz</a>
+            <a href="#slider-section"><i class="fas fa-images"></i> Slider</a> <a href="#tools"><i class="fas fa-tools"></i> To-Do</a>
+            <a href="#joke-section"><i class="fas fa-laugh-squint"></i> Jokes</a> </nav>
+    </header>
+
+    <main class="grid-container">
+
+        <aside id="about" class="sidebar card">
+            <div class="profile-info">
+                <img src="WhatsApp Image 2025-08-06 at 09.43.01_86c71354.jpg" alt="Profile Picture" class="profile-pic">
+                <h2 class="sidebar-heading">Ushashee Das</h2>
+                <p class="title">Full Stack Developer | Task-4 Capstone</p>
+            </div>
+            <p>
+                A passionate web developer proficient in modern HTML5, CSS3, and ES6 JavaScript. Experienced in building **responsive layouts**, implementing **DOM manipulation**, and working with **local data persistence**.
+            </p>
+            <a href="#joke-section" class="button primary-button full-width-button">See Jokes!</a>
+        </aside>
+
+        <section class="main-content">
+            
+            <div id="quiz-section" class="card component-card quiz-card">
+                <h2><i class="fas fa-brain"></i> Interactive API Quiz</h2>
+                <div id="quizContainer">
+                    <p id="quizStatus" class="quiz-status-message">Click 'Start Quiz' to load questions.</p>
+                    <div id="questionArea" style="display:none;">
+                        <p id="questionText" class="question-text"></p>
+                        <div id="optionsContainer" class="options-container">
+                            </div>
+                        <p id="feedback" class="feedback-message"></p>
+                    </div>
+                    
+                    <button id="startQuizBtn" class="accent-button full-width-button">Start Quiz</button>
+                </div>
+                
+                <div id="quizResults" style="display:none;">
+                    <h3>Quiz Complete!</h3>
+                    <p id="finalScore" class="quiz-final-score"></p>
+                    <button id="restartQuizBtn" class="primary-button full-width-button">Try Again</button>
+                </div>
+            </div>
+
+            <div id="slider-section" class="card component-card slider-card">
+                <h2><i class="fas fa-images"></i> Automated Picture Slider</h2>
+                
+                <div class="image-slider-container">
+                    <div id="imageSlider" class="image-slider">
+                        </div>
+                    <button class="slider-btn prev-btn" id="prevSlideBtn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next-btn" id="nextSlideBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div id="tools" class="card component-card">
+                <h2><i class="fas fa-tools"></i> Local Storage To-Do App</h2>
+                <div class="todo-app">
+                    <input type="text" id="taskInput" placeholder="New task..." required>
+                    <button id="addTaskBtn" class="primary-button">Add Task</button>
+                    <ul id="taskList">
+                        </ul>
+                </div>
+            </div>
+            
+            <div id="joke-section" class="card component-card joke-card">
+                <h2><i class="fas fa-smile-beam"></i> API Joke Cracker</h2>
+                
+                <div class="joke-content">
+                    <p id="jokeSetup" class="joke-text setup-text"></p>
+                    <p id="jokeDelivery" class="joke-text delivery-text" style="display:none;"></p>
+                    <p id="jokeStatus" class="joke-status">Click 'Get Joke' to start laughing!</p>
+                </div>
+
+                <div class="joke-actions">
+                    <button id="getJokeBtn" class="accent-button"><i class="fas fa-magic"></i> Get New Joke</button>
+                    <button id="punchlineBtn" class="primary-button" style="display:none;"><i class="fas fa-lightbulb"></i> Reveal Punchline</button>
+                </div>
+            </div>
+
+        </section>
+        
+        <footer class="footer">
+            &copy; 2025 John Doe Portfolio | Designed for Task-4 Implementation
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
